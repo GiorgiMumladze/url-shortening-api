@@ -1,7 +1,7 @@
 # URL shortening API
 
 🔗 **Live Website:**  
-https://giorgimumladze.github.io/chatbot/
+https://GiorgiMumladze.github.io/url-shortening-api/
 
 A project built with React + Vite.
 it simply shortens URL.
